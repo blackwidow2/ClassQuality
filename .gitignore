@@ -1,0 +1,26 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# Confidential Class Recordings & Media
+classrecordings/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.vtt
